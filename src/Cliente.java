@@ -39,6 +39,7 @@ public class Cliente {
 
             String msjServidor = new String(peticion.getData(),0, peticion.getLength());
             System.out.println("Respuesta del servidor = " + msjServidor);
+            System.out.println("La longitud de la palabra es = " + msjServidor.length() + " letras");
 
         } catch (SocketException e) {
             System.out.println("Error con el socket(cliente): "+ e.getMessage());
